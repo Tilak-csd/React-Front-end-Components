@@ -1,16 +1,33 @@
-# React + Vite
+# React Components Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal library of reusable **React components** for building modern web applications. This repo contains components that can be easily imported and used in future projects.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📦 Components
 
-## React Compiler
+This library includes various types of React components, such as:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **UI Components**: Buttons, Cards, Modals, Inputs, etc.
+- **Layout Components**: Navbar, Sidebar, Grid, Container, etc.
+- **Form Components**: Form inputs, validation components, dropdowns, etc.
+- **Utility Components**: Loading spinners, notifications, etc.
 
-## Expanding the ESLint configuration
+> More components will be added over time as I build new applications.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚡ Features
+
+- Modular and reusable components
+- Easy to integrate into any React project
+- Written using **React 18+** and **functional components**
+- Uses **Hooks** and modern React practices
+- Well-structured and commented code for easy understanding
+
+---
+
+## 👨‍💻 Author
+
+**Your Name**  
+[GitHub](https://github.com/Tilak-csd) | [Portfolio](http://programmercsd.free.nf)
